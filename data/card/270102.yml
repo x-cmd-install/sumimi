@@ -1,0 +1,188 @@
+about:
+  description: "Self-hosted web analytics on DuckDB: 57.5x less disk than Umami, a panel query that took a second now takes milliseconds, 20,000 requests/s in 256 MB. One binary, one directory, Umami-compatible API."
+  license: Apache-2.0
+  homepage: https://sumimi.dev
+  head: 1bcc38f
+  archived: false
+  latestVersion: "v0.25.0"
+  latestRelease: "v0.25.0"
+  latestPrerelease: ""
+  collectedAt: 2027-01-02T07:33:39Z
+timeline:
+  created: 2026-11-03
+  lastCommit: 2027-01-02
+  lastVersion: 2026-12-31
+  lastRelease: 2026-12-31
+  lastPrerelease: 
+popularity:
+  star: 4
+  watcher: 0
+  fork: 1
+  release: 37
+  contributor: 2
+  pullRequest: 4
+  issue: 452
+language:
+  Rust: 4630564
+  JavaScript: 638835
+  TypeScript: 153364
+  CSS: 133055
+  Python: 110049
+  Shell: 76685
+  Dockerfile: 4386
+  HTML: 3525
+  Makefile: 1613
+totalBytes: 5752076
+recent:
+  last30d:
+    since: 2026-12-03
+    release: 21
+    mergedPR: 3
+    openPR: 0
+    closedIssue: 303
+    openIssue: 2
+    commit: 560
+  last60d:
+    since: 2026-11-03
+    release: 37
+    mergedPR: 4
+    openPR: 0
+    closedIssue: 445
+    openIssue: 7
+    commit: 865
+  last90d:
+    since: 2026-10-04
+    release: 37
+    mergedPR: 4
+    openPR: 0
+    closedIssue: 445
+    openIssue: 7
+    commit: 869
+  last180d:
+    since: 2026-07-06
+    release: 37
+    mergedPR: 4
+    openPR: 0
+    closedIssue: 445
+    openIssue: 7
+    commit: 869
+  last360d:
+    since: 2026-01-07
+    release: 37
+    mergedPR: 4
+    openPR: 0
+    closedIssue: 445
+    openIssue: 7
+    commit: 869
+  last720d:
+    since: 2025-01-12
+    release: 37
+    mergedPR: 4
+    openPR: 0
+    closedIssue: 445
+    openIssue: 7
+    commit: 876
+total:
+  release: 37
+  mergedPR: 4
+  openPR: 0
+  closedIssue: 445
+  openIssue: 7
+  commit: 876
+---
+path: /home/runner/.x-repo/github.com/sumimi-dev/sumimi
+collectedAt: 2027-01-02T07:33:42Z
+loc:
+  Rust:
+    code: 87907
+    comments: 6068
+    blanks: 8311
+    files: 260
+  Html:
+    code: 24729
+    comments: 14
+    blanks: 830
+    files: 68
+  JavaScript:
+    code: 12264
+    comments: 2611
+    blanks: 845
+    files: 9
+  Css:
+    code: 6214
+    comments: 558
+    blanks: 1330
+    files: 2
+  Json:
+    code: 4762
+    comments: 0
+    blanks: 0
+    files: 80
+  TypeScript:
+    code: 2758
+    comments: 769
+    blanks: 365
+    files: 20
+  Python:
+    code: 2487
+    comments: 125
+    blanks: 334
+    files: 12
+  Sh:
+    code: 897
+    comments: 323
+    blanks: 150
+    files: 25
+  Sql:
+    code: 436
+    comments: 177
+    blanks: 14
+    files: 5
+  Xml:
+    code: 399
+    comments: 0
+    blanks: 0
+    files: 1
+  Toml:
+    code: 93
+    comments: 137
+    blanks: 17
+    files: 2
+  Dockerfile:
+    code: 34
+    comments: 55
+    blanks: 15
+    files: 1
+  Makefile:
+    code: 29
+    comments: 19
+    blanks: 10
+    files: 1
+  Yaml:
+    code: 15
+    comments: 13
+    blanks: 2
+    files: 1
+  Svg:
+    code: 4
+    comments: 0
+    blanks: 0
+    files: 4
+  Markdown:
+    code: 0
+    comments: 15362
+    blanks: 4422
+    files: 67
+  Text:
+    code: 0
+    comments: 3338
+    blanks: 629
+    files: 107
+total:
+  code: 144577
+  comments: 43890
+  blanks: 19839
+  files: 665
+---
+
+---
