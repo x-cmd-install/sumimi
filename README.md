@@ -14,12 +14,12 @@ x install sumimi
 
 ## Code insight
 
-Total: **145,635** lines of code across **418** files in the top 5 languages.
+Total: **143,028** lines of code across **419** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
 | Rust | 87,907 | 6,068 | 8,311 | 260 |
-| Html | 28,410 | 233 | 1,129 | 67 |
+| Html | 24,729 | 14 | 830 | 68 |
 | JavaScript | 12,264 | 2,611 | 845 | 9 |
 | Css | 6,214 | 558 | 1,330 | 2 |
 | Json | 4,762 | 0 | 0 | 80 |
@@ -33,27 +33,27 @@ Total: **145,635** lines of code across **418** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v0.25.0` (2026-12-31)
-- **Last commit**: 2027-01-01
+- **Last commit**: 2027-01-02
 - **Assets in release**: 12
 
 ## Popularity
 
-- **Stars**: 4 · **Forks**: 1 · **Open issues**: 439 · **Contributors**: 2
+- **Stars**: 4 · **Forks**: 1 · **Open issues**: 452 · **Contributors**: 2
 
 ## Totals (cumulative)
 
-- **Releases**: 37 · **Merged PRs**: 4 · **Open PRs**: 0 · **Closed issues**: 432 · **Open issues**: 7 · **Commits**: 832
+- **Releases**: 37 · **Merged PRs**: 4 · **Open PRs**: 0 · **Closed issues**: 445 · **Open issues**: 7 · **Commits**: 876
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-02 | 21 | 3 | 0 | 297 | 2 | 516 |
-| last60d | 2026-11-02 | 37 | 4 | 0 | 432 | 7 | 821 |
-| 90d | 2026-10-03 | 37 | 4 | 0 | 432 | 7 | 825 |
-| last180d | 2026-07-05 | 37 | 4 | 0 | 432 | 7 | 825 |
-| 360d | 2026-01-06 | 37 | 4 | 0 | 432 | 7 | 825 |
-| last720d | 2025-01-11 | 37 | 4 | 0 | 432 | 7 | 832 |
+| 30d | 2026-12-03 | 21 | 3 | 0 | 303 | 2 | 560 |
+| last60d | 2026-11-03 | 37 | 4 | 0 | 445 | 7 | 865 |
+| 90d | 2026-10-04 | 37 | 4 | 0 | 445 | 7 | 869 |
+| last180d | 2026-07-06 | 37 | 4 | 0 | 445 | 7 | 869 |
+| 360d | 2026-01-07 | 37 | 4 | 0 | 445 | 7 | 869 |
+| last720d | 2025-01-12 | 37 | 4 | 0 | 445 | 7 | 876 |
 
 ## Release assets
 
@@ -81,4 +81,4 @@ Install metadata for sumimi lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/270101.yml` · 2027-01-01T07:43:24Z._
+_Snapshot: `data/card/270102.yml` · 2027-01-02T07:33:51Z._
